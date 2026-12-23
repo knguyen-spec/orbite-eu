@@ -1,8 +1,5 @@
 # Révéler les réseaux derrière la présidentielle
 
-> Contribution au brainstorming. Auteur : _à compléter_
-> Cadre : projet de master IA, 2 mois, en groupe
-
 ## L'idée en bref
 
 Construire une carte interactive des liens entre élus, candidats et thèmes, à partir de données publiques et gratuites.
@@ -85,12 +82,4 @@ Construire une carte interactive des liens entre élus, candidats et thèmes, à
 ## Pistes écartées
 
 - **X / Twitter :** API payante et likes privés.
-- **Bluesky :** gratuit, mais trop déséquilibré politiquement (2 députés RN avec un compte actif en janvier 2026, [source](https://www.lejdd.fr/Societe/jequittex-le-petard-mouille-de-la-gauche-morale-166118)).
-
-## Questions pour le groupe
-
-1. Est-on d'accord sur le socle parrainages + liens cachés ?
-2. Quelle option choisit-on parmi les trois ?
-3. Quels thèmes retenir (3 à 5) ?
-4. L'école accepte-t-elle un projet sans réseaux sociaux ?
-5. Qui prend en charge les données, le graphe, le NLP et l'interface ?
+- **Bluesky :** gratuit, mais trop déséquilibré politiquement (2 députés RN avec un compte actif en janvier 2026, [source](https://www.lejdd.fr/Societe/jequittex-le-petard-mouille-de-la-gauche-morale-166118))
