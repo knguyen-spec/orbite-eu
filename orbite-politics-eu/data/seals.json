@@ -1,0 +1,65 @@
+[
+ {
+  "on": "2026-12-23",
+  "name": "Attal",
+  "print": "ea68cd8e7e8778490ef37cfb18fd6933267eb94fea637c02167dc877d8b86be0",
+  "prev": "",
+  "link": "3572d3ffb913588da85f1ea41c353b13200c03dba75172e5b40a91851e636a1f"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Glucksmann",
+  "print": "aba28d4a75aec1cca77b1ae26e7252c12242f31c8bae6353203223ee48c36ce4",
+  "prev": "3572d3ffb913588da85f1ea41c353b13200c03dba75172e5b40a91851e636a1f",
+  "link": "67e4284db27eeb4e5c1cc48b93a58248e89a3fdf5946ceb8e15622bbae97dcba"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Le Pen",
+  "print": "0508650bb496164b0e5c21548abf152d49387b3f628ff634897cb58905109929",
+  "prev": "67e4284db27eeb4e5c1cc48b93a58248e89a3fdf5946ceb8e15622bbae97dcba",
+  "link": "919bf3453aca942be2ee5ae7e2fcab93b048042b5933f174a4d1a5e1260e6dd1"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Lisnard",
+  "print": "f6122dec0d6d0a1135451ff5339ae66f6c2154a33e36edc7df9a5800b6980e51",
+  "prev": "919bf3453aca942be2ee5ae7e2fcab93b048042b5933f174a4d1a5e1260e6dd1",
+  "link": "66bcb0036309a3cb25f976f1f58864d3d698ec92b965bdf47b930ebb80268779"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Mélenchon",
+  "print": "a807b1a4564e1a2945a49381f17de0eb420affe4f27e629ed13e4dc6937708f5",
+  "prev": "66bcb0036309a3cb25f976f1f58864d3d698ec92b965bdf47b930ebb80268779",
+  "link": "61aa8763a43f8b7744089969de03f2c095dcdd5cf8985d127bd1850f39f70bc4"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Philippe",
+  "print": "4ffb1deb625eed57ceae51d9a19f0564dd26be2b3c56b81b54dc8337aff32816",
+  "prev": "61aa8763a43f8b7744089969de03f2c095dcdd5cf8985d127bd1850f39f70bc4",
+  "link": "f0602ee49691187cde1e4702b9dca6dc356030ae89a78a53b12eefd6d2c87a05"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Retailleau",
+  "print": "1f0bc26e6a7d953cace3cae74b5437592a62d343a000398d96ea8e03649f36e8",
+  "prev": "f0602ee49691187cde1e4702b9dca6dc356030ae89a78a53b12eefd6d2c87a05",
+  "link": "edcdcfda187fea3b12f174e2d0f4a0c63d6731aab965215397f49fd206369f94"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Roussel",
+  "print": "8965e2a127b8cdefe44ed3649e0cb72f74fa9916009d8d2e2d79b43556c416c3",
+  "prev": "edcdcfda187fea3b12f174e2d0f4a0c63d6731aab965215397f49fd206369f94",
+  "link": "2949d9679892f8a23a98ffe0d6c818113eb4f30e58b9c5aab638ab6c459e7f67"
+ },
+ {
+  "on": "2026-12-23",
+  "name": "Zemmour",
+  "print": "56adab494008a360b09b0670c593226c668e927b018fc549af07324072086260",
+  "prev": "2949d9679892f8a23a98ffe0d6c818113eb4f30e58b9c5aab638ab6c459e7f67",
+  "link": "29d3cccd7d2c16f47f09afd7c593b71356c97f811b9d70764f26134ef108ca85"
+ }
+]

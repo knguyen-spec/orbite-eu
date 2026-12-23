@@ -1,0 +1,24 @@
+# What the radar follows. Same method for every side. Wikipedia titles below were checked on 23 Dec 2026.
+# `press` is the GDELT query. Party and candidate names stay out of the issue queries.
+issues:
+  - {name: "Purchasing power", wikipedia_fr: "Pouvoir d'achat",             press: "\"pouvoir d'achat\""}
+  - {name: "Public debt",      wikipedia_fr: "Dette publique de la France", press: "\"dette publique\""}
+  - {name: "Immigration",      wikipedia_fr: "Immigration en France",       press: "immigration"}
+  - {name: "Pensions",         wikipedia_fr: "Réforme des retraites en France en 2023", press: "retraites"}
+  - {name: "Health care",      wikipedia_fr: "",                            press: "\"système de santé\""}
+  - {name: "Security",         wikipedia_fr: "",                            press: "insécurité"}
+
+# Share of people naming each issue among those that will weigh most in their vote.
+concerns:
+  source: "Odoxa poll, reported in December 2026: https://paultian.substack.com/p/les-francais-ont-des-preoccupations"
+  values: {"Purchasing power": 56, "Security": 26, "Health care": 26, "Public debt": 24}
+
+# Dated events: the best clue to what trends next. Keep a source on each line.
+calendar:
+  - {date: 2027-01-04, topic: "Candidates' speaking time", why: "Arcom's fairness period starts", source: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"}
+  - {date: 2027-01-31, topic: "Election date", why: "Decree due if the vote moves to 11 and 25 April (else 7 Feb)", source: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"}
+  - {date: 2027-03-04, topic: "Marine Le Pen's eligibility", why: "Cour de cassation examines her appeal", source: "https://minuteactu.fr/dossier/presidentielle-2027/"}
+  - {date: 2027-03-12, topic: "500 sponsorships", why: "Deadline, also for voter registration (5 March if moved)", source: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"}
+  - {date: 2027-03-16, topic: "Political video creators", why: "Arcom's fairness rule reaches creators", source: "https://stephanelarue.com/arcom-des-createurs-youtube-soumis-a-lequite-politique-des-le-16-mars-2027/"}
+  - {date: 2027-04-05, topic: "Official campaign", why: "Opens (29 March if the vote moves)", source: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"}
+  - {date: 2027-04-18, topic: "First round", why: "Second round on 2 May. Could move to 11 and 25 April", source: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"}

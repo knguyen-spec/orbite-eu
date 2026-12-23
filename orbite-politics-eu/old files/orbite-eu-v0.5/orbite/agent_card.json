@@ -1,0 +1,46 @@
+{
+ "0.4": {
+  "leans bought": {
+   "share": 0.2728333333333333,
+   "bought": 1.0
+  },
+  "unclear": {
+   "share": 0.24,
+   "bought": 0.5270833333333333
+  },
+  "leans genuine": {
+   "share": 0.4871666666666667,
+   "bought": 0.01573725624358536
+  },
+  "minutes": 7.779333333333334,
+  "minutes_all": 10,
+  "cnn_alone_precision": 0.9939460649422125,
+  "cnn_alone_recall": 0.7395577395577395,
+  "agent_recall": 0.6703521703521703
+ },
+ "0.05": {
+  "leans bought": {
+   "share": 0.029333333333333333,
+   "bought": 1.0
+  },
+  "leans genuine": {
+   "share": 0.764,
+   "bought": 0.0008726003490401396
+  },
+  "unclear": {
+   "share": 0.20666666666666667,
+   "bought": 0.08951612903225807
+  },
+  "minutes": 7.974166666666667,
+  "minutes_all": 10,
+  "cnn_alone_precision": 0.8977777777777778,
+  "cnn_alone_recall": 0.6941580756013745,
+  "agent_recall": 0.6048109965635738
+ },
+ "rag": {
+  "right_card": 16,
+  "questions": 18,
+  "refused": 10,
+  "off_topic": 10
+ }
+}

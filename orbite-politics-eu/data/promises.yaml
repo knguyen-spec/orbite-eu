@@ -1,0 +1,86 @@
+# 2027 pension promises: one theme, the same five questions for everyone, alphabetical order.
+# answer: yes | partly | not stated. "not stated" = not found in the source, not proof that no answer exists.
+# Read on 23 Dec 2026. Mostly ONE secondary source: check each line against the candidate's own text before publishing.
+theme: Pensions
+read_on: 2026-12-23
+main_source: https://carriva.fr/blog/presidentielle-2027-retraite-programmes-candidats
+questions:
+  measure: {label: "What exactly?", help: "A number or rule anyone can check later"}
+  date:    {label: "By when?",      help: "A start date or deadline"}
+  route:   {label: "By what route?", help: "Law, decree, referendum"}
+  money:   {label: "With what money?", help: "A cost or a funding source"}
+  step:    {label: "What comes first?", help: "The first concrete action"}
+candidates:
+  - name: Attal
+    party: Renaissance
+    promise: "Scrap the legal retirement age and move to a universal system with a funded part"
+    measure: [partly, "No legal age, but the penalty scale and target duration are not detailed"]
+    date: [not stated, ""]
+    route: [not stated, ""]
+    money: [not stated, ""]
+    step: [not stated, ""]
+  - name: Glucksmann
+    party: Place publique
+    promise: "Repeal the 2023 reform and return to 62, with earlier exits for hard jobs"
+    measure: [partly, "Age 62; contribution period not given"]
+    date: [not stated, ""]
+    route: ["yes", "New legislation"]
+    money: [not stated, ""]
+    step: ["yes", "Repeal the 2023 reform"]
+  - name: Le Pen
+    party: RN
+    promise: "Leave between 60 and 62 depending on when you started work, plus a mandatory funded pillar"
+    source: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen
+    measure: ["yes", "60 to 62 in six-month steps; 40 to 42 years of contributions"]
+    date: ["yes", "Repeal on 1 January 2028, phased in to 2032"]
+    route: ["yes", "Parliament, or a referendum without an absolute majority"]
+    money: ["yes", "Party figure: €18.6bn gross in 2032. An unpublished ministry note says about €23bn; the party disputes it"]
+    step: ["yes", "Repeal the 2023 reform"]
+  - name: Lisnard
+    party: Nouvelle Énergie
+    promise: "Legal age of 65 and a mandatory funded part"
+    measure: ["yes", "65, with 43.5 years; 3 of about 27 contribution points move to savings"]
+    date: [not stated, "A detailed reform was announced for December or January"]
+    route: [not stated, ""]
+    money: [partly, "Transition funded by about one point of GDP a year"]
+    step: [not stated, ""]
+  - name: Mélenchon
+    party: LFI
+    promise: "Return to 60 with 40 years of contributions, after a first step at 62"
+    measure: ["yes", "60, with 40 years at full rate"]
+    date: [not stated, "\"As soon as possible\""]
+    route: ["yes", "A law rewriting the Social Security Code"]
+    money: [partly, "€9bn for the step to 62; no figure for 60"]
+    step: ["yes", "Return to 62"]
+  - name: Philippe
+    party: Horizons
+    promise: "65 with 45 years of contributions, plus a mandatory funded part"
+    measure: ["yes", "65 with 45 years; one in three can leave earlier"]
+    date: [partly, "\"In under ten years\", without a calendar by birth year"]
+    route: [partly, "Some trackers report a referendum on the funded part; not confirmed here"]
+    money: [partly, "Candidate's estimate: about €30bn a year gained at full effect"]
+    step: [not stated, ""]
+  - name: Retailleau
+    party: LR
+    promise: "Minimum age of 63 with a penalty, full pension at 65"
+    measure: ["yes", "63 with 7% less per missing year; full pension at 65"]
+    date: [not stated, ""]
+    route: ["yes", "A law"]
+    money: [partly, "€42bn on pensions within a €197bn plan, candidate's figure"]
+    step: [not stated, ""]
+  - name: Roussel
+    party: PCF
+    promise: "No pension below the raised minimum wage"
+    measure: [partly, "A floor is given; no age or duration found"]
+    date: [not stated, ""]
+    route: [not stated, ""]
+    money: [not stated, ""]
+    step: [not stated, ""]
+  - name: Zemmour
+    party: Reconquête
+    promise: "64, then 65, and a gradual move to individual accounts"
+    measure: [partly, "Ages given; contribution period not stated"]
+    date: [partly, "65 around 2032, indicative; 20 to 30 years for the move to accounts"]
+    route: [not stated, ""]
+    money: [partly, "Spending cuts and higher employment; no pension figure"]
+    step: [not stated, ""]

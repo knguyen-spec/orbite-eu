@@ -1,0 +1,15 @@
+# The action ladder. A step counts only when a public document proves it.
+steps:
+  - {id: said,    label: "Said",     proof: "A dated public statement"}
+  - {id: planned, label: "Planned",  proof: "A bill or budget text that contains it"}
+  - {id: voted,   label: "Voted",    proof: "The law, with its number"}
+  - {id: decreed, label: "Decreed",  proof: "The decrees that make it usable, in the Journal officiel"}
+  - {id: live,    label: "In force", proof: "The date it applies to people"}
+case:
+  title: "Suspending the 2023 pension reform"
+  why: "A real, finished example: the vote was not the end of the story."
+  events:
+    - {step: planned, date: 2025-10-23, what: "Government adds the suspension to the 2026 social security budget bill", source: "https://cms.law/fr/fra/legal-updates/plfss-pour-2026-une-lettre-rectificative-pour-suspendre-la-reforme-des-retraites"}
+    - {step: voted,   date: 2025-12-30, what: "Law no. 2025-1403", source: "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14752"}
+    - {step: decreed, date: 2026-05-08, what: "Decrees no. 2026-344 and 2026-345 published", source: "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14752"}
+    - {step: live,    date: 2026-09-01, what: "Applies to pensions starting from this date", source: "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14752"}

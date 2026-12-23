@@ -1,0 +1,176 @@
+{
+ "standard": [
+  {
+   "model": "Logistic regression",
+   "auc": 0.918442287116052,
+   "ap": 0.9111518705076052,
+   "false_alarm": 0.12136929460580913,
+   "precision": 0.8117760617760618,
+   "recall": 0.7933962264150943,
+   "recall_burst": 0.9531812725090036,
+   "recall_steps": 0.9884615384615385,
+   "recall_trickle": 0.8753117206982544,
+   "recall_mimic": 0.33464052287581697
+  },
+  {
+   "model": "Gradient boosting",
+   "auc": 0.9498417234270204,
+   "ap": 0.9426289177950534,
+   "false_alarm": 0.1566390041493776,
+   "precision": 0.7895177028157234,
+   "recall": 0.8905660377358491,
+   "recall_burst": 0.9891956782713085,
+   "recall_steps": 0.9871794871794872,
+   "recall_trickle": 0.9488778054862843,
+   "recall_mimic": 0.6235294117647059
+  },
+  {
+   "model": "CNN",
+   "auc": 0.9704870951747175,
+   "ap": 0.9662334176380583,
+   "false_alarm": 0.15684647302904564,
+   "precision": 0.7978609625668449,
+   "recall": 0.9383647798742139,
+   "recall_burst": 0.9963985594237695,
+   "recall_steps": 0.9987179487179487,
+   "recall_trickle": 0.9937655860349127,
+   "recall_mimic": 0.7555555555555555
+  }
+ ],
+ "unseen": [
+  {
+   "attack": "burst",
+   "Logistic regression": 0.8717632552404438,
+   "Gradient boosting": 0.9463625154130703,
+   "CNN": 0.8674475955610358
+  },
+  {
+   "attack": "steps",
+   "Logistic regression": 0.9630086313193588,
+   "Gradient boosting": 0.8939580764488286,
+   "CNN": 0.9944512946979038
+  },
+  {
+   "attack": "trickle",
+   "Logistic regression": 0.7983970406905055,
+   "Gradient boosting": 0.4784217016029593,
+   "CNN": 0.9630086313193588
+  },
+  {
+   "attack": "mimic",
+   "Logistic regression": 0.27311960542540076,
+   "Gradient boosting": 0.4038224414303329,
+   "CNN": 0.3082614056720099
+  }
+ ],
+ "spoof": [
+  {
+   "spoof": 0.0,
+   "Logistic regression": {
+    "burst": 0.991,
+    "steps": 0.997,
+    "trickle": 0.952,
+    "mimic": 0.5145
+   },
+   "Gradient boosting": {
+    "burst": 0.9955,
+    "steps": 0.9975,
+    "trickle": 0.981,
+    "mimic": 0.835
+   },
+   "CNN": {
+    "burst": 0.996,
+    "steps": 1.0,
+    "trickle": 0.9975,
+    "mimic": 0.8775
+   }
+  },
+  {
+   "spoof": 0.25,
+   "Logistic regression": {
+    "burst": 0.975,
+    "steps": 0.9965,
+    "trickle": 0.9345,
+    "mimic": 0.3685
+   },
+   "Gradient boosting": {
+    "burst": 0.9945,
+    "steps": 0.994,
+    "trickle": 0.9675,
+    "mimic": 0.7285
+   },
+   "CNN": {
+    "burst": 0.9965,
+    "steps": 0.9995,
+    "trickle": 0.9955,
+    "mimic": 0.8545
+   }
+  },
+  {
+   "spoof": 0.5,
+   "Logistic regression": {
+    "burst": 0.937,
+    "steps": 0.9735,
+    "trickle": 0.8315,
+    "mimic": 0.184
+   },
+   "Gradient boosting": {
+    "burst": 0.98,
+    "steps": 0.9895,
+    "trickle": 0.891,
+    "mimic": 0.4665
+   },
+   "CNN": {
+    "burst": 0.9905,
+    "steps": 0.9975,
+    "trickle": 0.9905,
+    "mimic": 0.601
+   }
+  },
+  {
+   "spoof": 0.75,
+   "Logistic regression": {
+    "burst": 0.8955,
+    "steps": 0.9335,
+    "trickle": 0.6965,
+    "mimic": 0.0765
+   },
+   "Gradient boosting": {
+    "burst": 0.9715,
+    "steps": 0.9785,
+    "trickle": 0.778,
+    "mimic": 0.2355
+   },
+   "CNN": {
+    "burst": 0.9755,
+    "steps": 0.992,
+    "trickle": 0.9695,
+    "mimic": 0.289
+   }
+  },
+  {
+   "spoof": 1.0,
+   "Logistic regression": {
+    "burst": 0.868,
+    "steps": 0.886,
+    "trickle": 0.589,
+    "mimic": 0.046
+   },
+   "Gradient boosting": {
+    "burst": 0.959,
+    "steps": 0.976,
+    "trickle": 0.65,
+    "mimic": 0.117
+   },
+   "CNN": {
+    "burst": 0.9635,
+    "steps": 0.983,
+    "trickle": 0.9505,
+    "mimic": 0.1185
+   }
+  }
+ ],
+ "export_max_diff": 7.450580596923828e-07,
+ "brier": 0.05972891504566896,
+ "threshold": 0.20493964850902557
+}

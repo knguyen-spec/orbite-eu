@@ -1,0 +1,34 @@
+{
+  "texts": 527,
+  "themes": 10,
+  "supervised": {
+    "test": "train on seven candidates, test on the eighth, eight times",
+    "accuracy": 0.681,
+    "macro_f1": 0.684,
+    "baseline_accuracy": 0.241,
+    "f1_by_theme": {
+      "Economy and budget": 0.67,
+      "Education": 0.64,
+      "Energy and environment": 0.67,
+      "Europe and world": 0.72,
+      "Health": 0.73,
+      "Housing": 0.55,
+      "Immigration": 0.67,
+      "Pensions and welfare": 0.65,
+      "Rights and institutions": 0.71,
+      "Security": 0.83
+    }
+  },
+  "unsupervised": {
+    "test": "NMF topics compared with the labels it never saw",
+    "nmi": 0.138
+  },
+  "search": {
+    "test": "find the original measure from its plain-language rewording",
+    "questions": 137,
+    "top1": 0.277,
+    "top5": 0.467,
+    "off_topic_refused": "14/18",
+    "real_questions_refused": "12/137"
+  }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbite Politics EU demo (Kelsy v1)</title>
+<meta name="claude:search" content="Orbite Politics EU demo, version Kelsy v1. Shows what 193 French 2027 campaign measures need to become real: decree, vote, constitution change or Europe. A person filters measures by candidate and route, follows a real pension case from vote to decree, tests a promise and estimates when it could take effect. Also: political risk, promise tracker, election France.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a15);--ink:light-dark(#14231e,#eaf3ee);--soft:light-dark(#55665f,#a9bdb4);--line:light-dark(#d5e0da,#2a4037);--deep:#123f33;--hot:#e4572e;--hotx:light-dark(#b03c17,#ff9a78);--yes:light-dark(#cfe5da,#1d4a3b);--part:light-dark(#f7e6c0,#57440f);--no:light-dark(#eff1f0,#1a2923)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.07;margin:0}h2{font-size:clamp(28px,4.4vw,40px)}
+.w{max-width:1240px;margin:auto;padding:0 20px}section{padding:52px 0}p{max-width:68ch}a{color:inherit}
+label{display:block;font-weight:600;margin-bottom:4px}input,textarea,select{width:100%;min-height:44px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--soft);border-radius:6px;padding:9px 11px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}.s{color:var(--soft);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:760px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px}.stack td{display:flow-root;border:0!important;padding:5px 8px!important;padding-inline-start:9em!important}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;font-weight:600}.stack td:first-child{padding-inline-start:0!important;width:auto}.stack td:first-child::before{display:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+</head><body>
+<style>.hero{background:var(--deep);color:#fff;padding:26px 0 40px}.logo{display:flex;align-items:end;gap:4px;height:34px}.logo i{width:7px;border-radius:2px;background:#8fc3ae}.logo i:last-of-type{background:var(--hot)}.logo b{font:600 30px/1 Newsreader,Georgia,serif;margin-left:9px}
+.hero h1{font-size:clamp(34px,5.6vw,52px);max-width:17ch;margin:30px 0 12px}.hero p{color:#d5e8df;margin:0 0 26px}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;align-items:end;list-style:none;margin:0;padding:0}.st li{display:flex;flex-direction:column;justify-content:end}.st span{display:block;font-size:14px;color:#d5e8df}.st b{font-size:18px}.st i{display:block;background:#4d9b80;margin-top:8px;border-radius:4px 4px 0 0}.st .gap i{background:var(--hot)}.st strong{color:#ffc3ae}
+@media(max-width:600px){.st b{font-size:15px}.st span{font-size:13px}}.logo small{font:400 16px "Source Sans 3",sans-serif;color:#d5e8df;margin-left:4px}.rt{list-style:none;margin:0;padding:0;display:grid;gap:8px}.rt li{display:grid;grid-template-columns:12em 1fr;gap:12px;align-items:center}.rt span{display:flex;align-items:center;gap:10px;font-weight:600}.rt i{display:block;height:22px;border-radius:0 4px 4px 0;background:#4d9b80}.rt .d i{background:var(--hot)}.rt .n i{background:#6f8a80}
+@media(max-width:600px){.rt li{grid-template-columns:8.6em 1fr;font-size:14.5px}}.band .st span{color:var(--soft)}.band .st strong{color:var(--hotx)}</style>
+<header class="hero"><div class="w">
+<div class="logo" role="img" aria-label="Orbite Politics EU"><i style="height:10px"></i><i style="height:15px"></i><i style="height:20px"></i><i style="height:26px"></i><i style="height:33px"></i><b>Orbite <small>Politics EU</small></b></div>
+<h1>Who wins is only half the question</h1>
+<p>Of __ALL__ measures in eight 2027 programmes, only __DECREE__ are marked as possible by decree alone. Most need a vote in Parliament, and __HARD__ need a new constitution text or Europe's agreement. Orbite shows which.</p>
+<ul class="rt" id="rt"></ul>
+</div></header>
+
+<section><div class="w"><h2>Look up a measure</h2>
+<p>Pick a candidate, a theme or a route. The wording is in French, as published.</p>
+<style>.f{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 8px}@media(max-width:860px){.f{grid-template-columns:1fr 1fr}}.box{max-height:520px;overflow:auto;border-block:1px solid var(--line)}.m th:first-child{width:17%}.m thead th{position:sticky;top:0;background:var(--bg)}.m th:last-child{width:34%}</style>
+<div class="f"><div><label for="fc">Candidate</label><select id="fc"></select></div><div><label for="ft">Theme</label><select id="ft"></select></div><div><label for="fr">Route</label><select id="fr"></select></div><div><label for="fq">Word in French</label><input id="fq" type="search" placeholder="retraite"></div></div>
+<p id="n" aria-live="polite"></p>
+<div class="box" tabindex="0" role="region" aria-label="Measures"><table class="t m stack"><thead><tr><th>Candidate</th><th>Measure</th><th>Route</th><th>Budget effect in 2030, € bn a year</th><th>What stands in the way</th></tr></thead><tbody id="mb"></tbody></table></div>
+<p class="s">Measures, obstacles and cost ranges: <a href="https://p2027.org">Promesses 2027</a>, 22 December 2026, CC BY 4.0. The cost ranges are that site's own estimates; a minus sign means a bigger deficit. Orbite reads the route from the obstacle text, and a lawyer has not checked it.</p>
+</div></section>
+
+<section class="band"><div class="w"><h2>A vote is not yet action</h2>
+<p>France suspended its pension reform by law on 30 December 2025. The decrees that made it usable came __GAP__ days later.</p>
+<ol class="st" id="st" style="margin-top:24px"></ol></div></section>
+
+<section><div class="w"><h2>Six of nine candidates give no date</h2>
+<p>Pension promises for 2027, put to the same five questions. The answers show how much detail was found, not whether a promise is good. Candidates are in alphabetical order and never ranked.</p>
+<style>.t{width:100%;border-collapse:collapse;font-size:14.5px}.t th{text-align:left;padding:8px;border-bottom:2px solid var(--ink)}.t td{padding:9px 8px;border-bottom:1px solid var(--line);border-right:3px solid var(--bg);vertical-align:top}.t th:first-child{width:23%}@media(min-width:761px){.t{table-layout:fixed}}</style>
+<table class="t stack"><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table>
+<p class="s">Read on __READ__, mostly from one secondary source. Each line must be checked against the candidate's own text before publication.</p>
+</div></section>
+
+<style>.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}.band{background:light-dark(#eef5f1,#11241d)}.q{display:grid;grid-template-columns:10em 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.q em{font-style:normal;color:var(--hotx);font-weight:600}.g{display:grid;grid-template-columns:1fr 1fr;gap:14px}.big{font:600 clamp(32px,5vw,46px)/1.1 Newsreader,Georgia,serif;margin:22px 0 6px}</style>
+<section class="band"><div class="w two">
+<div><h2>Test a promise</h2><p>Paste one in English or French to see the questions it leaves open.</p>
+<label for="promise">Promise</label><textarea id="promise" rows="3">We will raise the minimum wage.</textarea>
+<div id="res" aria-live="polite" style="margin-top:12px"></div><p class="s">Simple word rules, no AI. They read the wording and do not judge the promise.</p></div>
+<div><h2>When could it be real?</h2><p>Set the waits and see when a promise would reach people.</p>
+<div class="g"><div><label for="start">Work starts</label><input id="start" type="date" value="2027-05-14"></div>
+<div><label for="route">Route</label><select id="route"><option value="law">New law, then decrees</option><option value="decree">Decree only</option></select></div>
+<div id="f-bill"><label for="bill">Days to table a bill</label><input id="bill" type="number" min="0" max="1500"></div><div id="f-vote"><label for="vote">Days from bill to law</label><input id="vote" type="number" min="0" max="1500"></div>
+<div><label for="decree">Days to publish decrees</label><input id="decree" type="number" min="0" max="1500"></div><div><label for="live">Days from decree to real life</label><input id="live" type="number" min="0" max="1500"></div></div>
+<div class="big" id="when" aria-live="polite"></div><div id="path"></div>
+<p class="s">A planning aid, not a forecast. The waits come from the pension case above, except the 60 days to table a bill, which is an assumption. A law also needs a majority.</p></div>
+</div></section>
+
+<section class="why"><style>.why{background:var(--deep);color:#fff}.why p{font-size:19px;color:#e3f0ea}.why .s{font-size:14px;color:#bcd6ca}</style><div class="w"><h2>Keep democracy alive</h2>
+<p>Our mission is to show every citizen, clearly and fairly, how a political promise becomes action.</p>
+<p>We want politics that works for the good of all citizens, with representatives judged on what they do for society, even when debate is polarised and the internet is polluted.</p>
+<p class="s">Only 22% of people in France trust politics (<a href="https://www.sciencespo.fr/cevipof/fr/actualites/barometre-de-la-confiance-politique-cevipof-2026-la-confiance-s-effondre-en-politique-la-proximite-fait-figure-de-refuge/">CEVIPOF, February 2026</a>). Orbite is free for citizens and takes no money from parties.</p></div></section>
+
+<section><div class="w"><h2>Sources</h2><p>Pension case: <a href="https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14752">National Assembly, question 14752</a> and <a href="https://cms.law/fr/fra/legal-updates/plfss-pour-2026-une-lettre-rectificative-pour-suspendre-la-reforme-des-retraites">CMS</a>. Promises: <a href="https://carriva.fr/blog/presidentielle-2027-retraite-programmes-candidats">Carriva comparison</a> and <a href="https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen">Public Sénat</a> for Marine Le Pen.</p></div></section>
+<script type="application/json" id="data">__DATA__</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}),day=s=>new Date(s+'T00:00:00Z'),add=(d,n)=>new Date(+d+n*864e5);
+$('st').innerHTML=D.events.map((e,i)=>`<li class="${e.step=='voted'?'gap':''}"><b>${E(e.label)}</b><span>${fmt(day(e.date))}</span>${e.step=='voted'?`<strong>${D.gap} days stuck here</strong>`:''}<i style="height:${40+i*46}px"></i></li>`).join('');
+const plain=s=>s.toLowerCase().replace(/\u2019/g,"'").normalize('NFKD').replace(/\p{M}/gu,'');
+const M=D.measures,R=D.routes,cnt=r=>M.filter(m=>m[3]==r).length,mx=Math.max(...Object.keys(R).map(cnt));
+$('rt').innerHTML=Object.entries(R).map(([k,l])=>`<li class="${k=='decree'?'d':k=='not stated'?'n':''}">${E(l)}<span><i style="width:${cnt(k)/mx*82}%"></i>${cnt(k)}</span></li>`).join('');
+const opt=(id,all,a)=>$(id).innerHTML=`<option value="">${all}</option>`+a.map(([v,l])=>`<option value="${E(v)}">${E(l)}</option>`).join(''),uniq=i=>[...new Set(M.map(m=>m[i]))].map(v=>[v,v]);
+opt('fc','All',uniq(0));opt('ft','All',uniq(1).sort());opt('fr','All',Object.entries(R));
+const eu=(a,b)=>a||b?`${a>0?'+':''}${a.toFixed(1)} to ${b>0?'+':''}${b.toFixed(1)}`.replace(/-/g,'\u2212'):'No figure';
+const list=()=>{const w=plain($('fq').value.trim()),r=M.filter(m=>(!$('fc').value||m[0]==$('fc').value)&&(!$('ft').value||m[1]==$('ft').value)&&(!$('fr').value||m[3]==$('fr').value)&&(!w||plain(m[2]+' '+m[6]).includes(w)));
+$('n').textContent=r.length?`${r.length} measure${r.length>1?'s':''}`:'No measure matches. Remove a filter or try another word.';
+$('mb').innerHTML=r.map(m=>`<tr><td><b>${E(m[0])}</b><br>${E(m[1])}</td><td data-l="Measure" lang="fr">${E(m[2])}</td><td data-l="Route">${E(R[m[3]])}</td><td data-l="2030, € bn">${eu(m[4],m[5])}</td><td data-l="Obstacle" lang="fr">${E(m[6])}</td></tr>`).join('')};
+const Q=Object.entries(D.questions);
+$('th').innerHTML='<th>Candidate</th>'+Q.map(([,q])=>`<th>${E(q.label)}</th>`).join('');
+const C={yes:['--yes','Yes'],partly:['--part','Partly'],'not stated':['--no','Not stated']};
+$('tb').innerHTML=D.candidates.map(c=>`<tr><td><b>${E(c.name)}</b> (${E(c.party)})<br>${E(c.promise)}</td>`+Q.map(([k,q])=>`<td data-l="${E(q.label)}" style="background:var(${C[c[k][0]][0]})"><b>${C[c[k][0]][1]}</b>${c[k][1]?'<br>'+E(c[k][1]):''}</td>`).join('')+'</tr>').join('');
+const test=()=>{const s=plain($('promise').value);$('res').innerHTML=Q.map(([k,q])=>{const t=k=='measure'?s.replace(new RegExp(D.dates,'g'),' '):s,m=t.match(new RegExp(D.rules[k]));return `<div class="q"><b>${E(q.label)}</b>${m?`<span>Found: ${E(m[0].trim())}</span>`:`<em>Open. ${E(D.ask[k])}</em>`}</div>`}).join('')};
+$('promise').addEventListener('input',test);
+for(const k in D.waits)$(k).value=D.waits[k];
+const names={bill:'Bill',vote:'Law',decree:'Decrees',live:'In force'};
+const time=()=>{const law=$('route').value=='law';$('f-bill').hidden=$('f-vote').hidden=!law;if(!$('start').value)return;let d=day($('start').value);const o=(law?['bill','vote','decree','live']:['decree','live']).map(k=>{d=add(d,Math.min(1500,Math.max(0,+$(k).value||0)));return `${names[k]}: ${fmt(d)}`});$('when').textContent=d.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});$('path').textContent=o.join(' → ')};
+for(const i of['start','route','bill','vote','decree','live'])$(i).addEventListener('input',time);
+for(const i of['fc','ft','fr','fq'])$(i).addEventListener('input',list);
+test();time();list();
+}</script>
+__HOT__
+</body></html>

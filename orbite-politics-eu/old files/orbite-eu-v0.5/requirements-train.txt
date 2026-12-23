@@ -1,0 +1,3 @@
+# Only needed to retrain the network; the app itself does not use these.
+torch>=2.4
+scikit-learn>=1.5
